@@ -1,3 +1,5 @@
+<b>NOTE: Using this project, the table with all the data must be named 'shows'</b>
+<br>
 This project needs a very specifically set up database to work properly.  It can use any number of entries, but needs to be set up in the following way:
 
 <table align="center">
@@ -38,6 +40,6 @@ LINK:  A YouTube link that will be navigated to in the embedded video when the l
 
 The easiest way to do this is to make a .csv and upload it to the website or your localhost.
 
-NOTE: PERSON1, PERSON2, and LINK need to be set to 'none' by default, otherwise the application will output that people are in those shifts and assign a faulty link to the links.
+<b>NOTE: PERSON1, PERSON2, and LINK need to be set to 'none' by default, otherwise the application will output that people are in those shifts and assign a faulty link to the links.</b>
 
 It is important to clearly fill in the TYPE column with either "Show", "Movie", "Panel", "Event", or "Table".  If these labels are not used, the application will not display them.
